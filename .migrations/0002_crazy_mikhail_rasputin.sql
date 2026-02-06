@@ -1,0 +1,2 @@
+ALTER TABLE "authentication" ADD COLUMN "expires_at" timestamp with time zone NOT NULL;--> statement-breakpoint
+ALTER TABLE "authentication" ADD CONSTRAINT "authentication_access_token_unique" UNIQUE("access_token");
