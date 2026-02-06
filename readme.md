@@ -1,4 +1,4 @@
-<h1 align="center">MANAGER CONTROL – Backend API</h1>
+<h1 align="center"> JUDO – Backend API</h1>
 
 <p align="center">
   API backend construída com <strong>Node.js</strong>, <strong>Fastify</strong> e <strong>TypeScript</strong>,
@@ -38,21 +38,10 @@ src/
 ├── http/
 │   ├── routes/
 │   │   ├── authentication.route.ts
-│   │   ├── stock.route.ts
-│   │   ├── project.route.ts
-│   │   └── work-order.route.ts
 │   │
 │   └── apps/
 │       ├── authentication/
-│       ├── projects/
-│       ├── stocks/
-│       └── work-order/
-│           ├── const/
-│           ├── dtos/
-│           ├── repositories/
-│           ├── utils/
-│           ├── create-order-by-user.ts
-│           └── update-order-by-user.ts
+│
 │
 ├── utils/
 ├── main.ts
@@ -106,105 +95,6 @@ O middleware valida:
       <td>POST</td>
       <td>/v1/auth</td>
       <td>Autentica o usuário e retorna o JWT</td>
-    </tr>
-  </tbody>
-</table>
-
-<hr />
-
-<h3>📦 Stock</h3>
-
-<p><strong>Prefixo:</strong> <code>/v1/stock</code></p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Método</th>
-      <th>Rota</th>
-      <th>Descrição</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>GET</td>
-      <td>/v1/stock</td>
-      <td>Lista todos os itens do estoque</td>
-    </tr>
-    <tr>
-      <td>POST</td>
-      <td>/v1/stock</td>
-      <td>Cria um novo item no estoque</td>
-    </tr>
-    <tr>
-      <td>GET</td>
-      <td>/v1/stock/:id</td>
-      <td>Busca um item específico</td>
-    </tr>
-    <tr>
-      <td>PUT</td>
-      <td>/v1/stock/:id</td>
-      <td>Atualiza um item do estoque</td>
-    </tr>
-    <tr>
-      <td>DELETE</td>
-      <td>/v1/stock/:id</td>
-      <td>Remove um item do estoque</td>
-    </tr>
-  </tbody>
-</table>
-
-<hr />
-
-<h3>📁 Project</h3>
-
-<p><strong>Prefixo:</strong> <code>/v1/project</code></p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Método</th>
-      <th>Rota</th>
-      <th>Descrição</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>GET</td>
-      <td>/v1/project</td>
-      <td>Lista projetos</td>
-    </tr>
-    <tr>
-      <td>POST</td>
-      <td>/v1/project</td>
-      <td>Cria um novo projeto</td>
-    </tr>
-  </tbody>
-</table>
-
-<hr />
-
-<h3>🛠️ Work Order</h3>
-
-<p><strong>Prefixo:</strong> <code>/v1/work-order</code></p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Método</th>
-      <th>Rota</th>
-      <th>Descrição</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>POST</td>
-      <td>/v1/work-order</td>
-      <td>Cria uma ordem de serviço</td>
-    </tr>
-    <tr>
-      <td>PUT</td>
-      <td>/v1/work-order/:order_id</td>
-      <td>Atualiza uma ordem de serviço</td>
     </tr>
   </tbody>
 </table>
